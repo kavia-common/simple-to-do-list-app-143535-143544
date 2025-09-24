@@ -1,0 +1,43 @@
+.todo-tasks {
+  background-color: var(--color-primary);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-xl);
+}
+
+.todo-tasks__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-xl);
+}
+
+.todo-tasks__title {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-error);
+}
+
+.todo-tasks__today {
+  color: var(--color-text-secondary);
+  margin-left: var(--spacing-md);
+}
+
+.todo-tasks__add {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  background: none;
+  border: none;
+  color: var(--color-text-secondary);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.todo-tasks__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}

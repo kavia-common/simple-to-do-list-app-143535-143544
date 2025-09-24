@@ -1,0 +1,26 @@
+.completed-tasks {
+  background-color: var(--color-primary);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-xl);
+}
+
+.completed-tasks__header {
+  display: flex;
+  align-items: center;
+  margin-bottom: var(--spacing-xl);
+}
+
+.completed-tasks__title {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-orange);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.completed-tasks__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
